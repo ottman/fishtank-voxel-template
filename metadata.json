@@ -1,0 +1,28 @@
+{
+  "name": "Voxel World",
+  "description": "A Minecraft-inspired voxel sandbox game - explore procedurally generated terrain, build structures, and rack up points!",
+  "version": "1.0.0",
+  "tags": ["sandbox", "voxel", "building", "3d", "exploration"],
+  "thumbnail": "/assets/thumbnail.png",
+  "controls": {
+    "keyboard": {
+      "WASD": "Move",
+      "Space": "Jump / Fly Up",
+      "Shift": "Fly Down",
+      "F": "Toggle Fly Mode",
+      "Mouse": "Look Around",
+      "Left Click": "Destroy Block",
+      "Right Click": "Place Block",
+      "Scroll": "Change Block Type",
+      "Escape": "Pause"
+    }
+  },
+  "features": [
+    "Procedurally generated voxel terrain",
+    "Multiple block types (grass, dirt, stone, sand, wood, brick, glass)",
+    "Build and destroy blocks",
+    "Fly mode for exploration",
+    "Score tracking (blocks + time)"
+  ],
+  "inspirations": ["Minecraft", "Biomes"]
+}
